@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | AfriGestion</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Afri<span>Gestion</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+                    <li><a href="tarifs.html">Tarifs</a></li>
+                    <li><a href="apropos.html">À Propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="burger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="padding: 120px 0 60px;">
+        <div class="container">
+            <h1>Contactez-nous</h1>
+            <p>Une question ? Un projet ? Notre équipe est là pour vous aider.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="contact-container">
+                <div class="reveal">
+                    <h2 style="margin-bottom: 20px; color: var(--primary-blue);">Nos Coordonnées</h2>
+                    <p style="margin-bottom: 30px;">N'hésitez pas à nous contacter directement via WhatsApp ou via le formulaire ci-contre.</p>
+                    
+                    <div style="margin-bottom: 20px; display: flex; align-items: center; gap: 15px;">
+                        <i data-lucide="phone" style="color: var(--accent-green);"></i>
+                        <span>+243 896 034 805</span>
+                    </div>
+                    <div style="margin-bottom: 20px; display: flex; align-items: center; gap: 15px;">
+                        <i data-lucide="mail" style="color: var(--accent-green);"></i>
+                        <span>oscarmazunda48@gmail.com</span>
+                    </div>
+                    <div style="margin-bottom: 40px; display: flex; align-items: center; gap: 15px;">
+                        <i data-lucide="map-pin" style="color: var(--accent-green);"></i>
+                        <span>Kinshasa, Gombe, RDC</span>
+                    </div>
+
+                    <a href="https://wa.me/243896034805?text=Bonjour,%20je%20souhaite%20commander%20AfriGestion." target="_blank" class="btn btn-whatsapp" style="width: fit-content;">
+                        <i data-lucide="message-circle"></i> Commander via WhatsApp
+                    </a>
+                </div>
+
+                <div class="contact-form reveal">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" required placeholder="Votre nom">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" required placeholder="Votre numéro">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="Votre email">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="Comment pouvons-nous vous aider ?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>AfriGestion</h4>
+                    <p>Le logiciel de gestion commerciale n°1 en RDC.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+                        <li><a href="tarifs.html">Tarifs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>Kinshasa, RDC</li>
+                        <li>+243 896 034 805</li>
+                        <li>oscarmazunda48@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AfriGestion. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/243896034805?text=Bonjour,%20je%20suis%20intéressé%20par%20AfriGestion.%20Pouvez-vous%20me%20donner%20plus%20d’informations%20?" target="_blank" class="whatsapp-float">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <script type="module" src="/src/script.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
